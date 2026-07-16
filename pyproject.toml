@@ -1,0 +1,17 @@
+[project]
+name = "llamaindex-py-rag-agent-demo"
+version = "0.1.0"
+description = "LlamaIndex FunctionAgent demo (Python) — RAG knowledge_base tool + math tools, OpenAI and Gemini backends."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "llama-index-core>=0.12.0",
+    "llama-index-embeddings-openai>=0.3.0",
+    "llama-index-embeddings-google-genai>=0.1.0",
+    "llama-index-llms-openai>=0.3.0",
+    "llama-index-llms-google-genai>=0.1.0",
+    "python-dotenv>=1.0.0",
+]
+
+[tool.uv]
+package = false
